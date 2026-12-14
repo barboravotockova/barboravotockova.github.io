@@ -1,6 +1,6 @@
 /**
  * Přepínač světlého / tmavého režimu (tlačítko [data-theme-toggle] v hlavičce).
- * Bez uložené volby řídí režim CSS podle nastavení systému (prefers-color-scheme), jinak světlý.
+ * Bez uložené volby je výchozí tmavý režim (Bára 2026-12-14; dřív podle systému, jinak světlý).
  * Uložená volba (localStorage "theme": "light" | "dark") se zapíše jako data-theme na <html>.
  * aria-pressed na tlačítku = tmavý režim zapnutý.
  */
@@ -12,8 +12,8 @@
 
     try {
         var saved = window.localStorage.getItem('theme');
-        if (saved === 'light' || saved === 'dark') { root.setAttribute('data-theme', saved); }
-    } catch (e) {}
+        root.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+    } catch (e) { root.setAttribute('data-theme', 'dark'); }
 
     function isDark() {
         var t = root.getAttribute('data-theme');

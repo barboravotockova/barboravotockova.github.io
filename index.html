@@ -19,7 +19,7 @@
 
 
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +32,7 @@
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#f6f6f6">
+    <meta name="theme-color" content="#0b0b0b">
 
     
 
@@ -51,7 +51,7 @@
 
 
     <script>(function (h) {
-        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') { h.setAttribute('data-theme', t); } } catch (e) {}
+        try { var t = localStorage.getItem('theme'); h.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); } catch (e) { h.setAttribute('data-theme', 'dark'); }
     }(document.documentElement));
     (function (d) {
         try {
@@ -117,13 +117,11 @@
                         <div class="nav-flyout__card">
                         <ul class="nav-flyout__list">
                             <li><a class="nav-flyout__link" href="projekty/amix/index.html"><span class="nav-flyout__name">AMIX</span><span class="nav-flyout__meta">E‑shop · Workshop</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/palac-liebieg/index.html"><span class="nav-flyout__name">Palác Liebieg</span><span class="nav-flyout__meta">Uživatelský průzkum · Workshop</span></a></li>
                             <li><a class="nav-flyout__link" href="projekty/liberecky-kraj/index.html"><span class="nav-flyout__name">Liberecký kraj</span><span class="nav-flyout__meta">Redesign · WCAG · Design systém</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Project lead · Landing pages</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/praha-3-edu-lk/index.html"><span class="nav-flyout__name">Praha 3 a EDU LK</span><span class="nav-flyout__meta">Přístupné portály</span></a></li>
+                            <li><a class="nav-flyout__link" href="projekty/edu-lk/index.html"><span class="nav-flyout__name">EDU LK</span><span class="nav-flyout__meta">Portál pro školy a rodiče</span></a></li>
                             <li><a class="nav-flyout__link" href="projekty/tgs/index.html"><span class="nav-flyout__name">TGS</span><span class="nav-flyout__meta">Web a aplikace</span></a></li>
-                            <li><a class="nav-flyout__link" href="index.html#projekty"><span class="nav-flyout__name">iQLANDIA</span><span class="nav-flyout__meta">FutureCareer</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/vetkom/index.html"><span class="nav-flyout__name">Vetkom</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="projekty/kvl-cr/index.html"><span class="nav-flyout__name">KVL ČR</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="projekty/reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Web · Landing pages</span></a></li>
                         </ul>
                         </div>
                         <a class="nav-flyout__all" href="index.html#projekty">Všechny projekty</a>
@@ -158,7 +156,7 @@
             <div class="hero__content" data-enter>
                 <div class="hero__text">
                     <div class="sm_intext" data-cms-text="home:hero">
-                        <h1>Design změn, se kterými to jde snáz. <br><em>Lidem i organizacím.</em></h1>
+                        <h1>Design, se kterým to jde snáz. <br><em>Lidem i organizacím.</em></h1>
                     </div>
                 </div>
                 <div class="hero__bottom">
@@ -191,9 +189,11 @@
                         <li class="clients__item" data-cms-photo><img src="media/static/votockova/gallery-loga-07.png" alt="Reservanto" width="480" height="200" loading="lazy"></li>
                         <li class="clients__item" data-cms-photo><img src="media/static/votockova/gallery-loga-08.png" alt="iQLANDIA" width="480" height="200" loading="lazy"></li>
                         <li class="clients__item" data-cms-photo><img src="media/static/votockova/gallery-loga-09.png" alt="Komora veterinárních lékařů České republiky" width="480" height="200" loading="lazy"></li>
+                        <li class="clients__item" data-cms-photo><img src="media/static/votockova/gallery-loga-10.png" alt="AMIX" width="480" height="200" loading="lazy"></li>
+                        <li class="clients__item" data-cms-photo><img src="media/static/votockova/gallery-loga-11.png" alt="Palác Liebieg" width="480" height="200" loading="lazy"></li>
                     </ul>
                     <div class="clients__more">
-                        <div class="sm_intext" data-cms-text="home:clients-more"><ul><li>AMIX</li><li>Palác Liebieg</li><li>a další</li></ul></div>
+                        <div class="sm_intext" data-cms-text="home:clients-more"><ul><li>a další</li></ul></div>
                     </div>
                 </div>
             </div>
@@ -208,35 +208,27 @@
             <ul class="projects__grid" data-cms-gallery="projekty" data-motion="stagger">
                 <li class="project" data-cms-photo>
                     <div class="project__photo"><img src="media/static/votockova/project-amix.webp" alt="Sáček proteinu AMIX IsoPrime a šejkr na antukovém tenisovém kurtu, za nimi běží hráč s raketou" width="1152" height="928" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-1"><p><a href="projekty/amix/index.html">AMIX: e-shop a produktové řady</a></p><p>UX konzultace · E-shop · Workshop</p></div></div>
+                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-1"><p><a href="projekty/amix/index.html">AMIX: e-shop a produktové řady</a></p><p>UX konzultace · E-shop · Facilitace workshopu</p></div></div>
                 </li>
                 <li class="project" data-cms-photo>
-                    <div class="project__photo"><img src="media/static/votockova/gallery-projekty-02.webp" alt="Ukázka z workshopu Paláce Liebieg" width="1600" height="900" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-2"><p><a href="projekty/palac-liebieg/index.html">Palác Liebieg: struktura portálu</a></p><p>Uživatelský průzkum · Workshop</p></div></div>
+                    <div class="project__photo"><img src="media/static/votockova/project-edulk.webp" alt="Portál EDU LK na notebooku a telefonu" width="2400" height="1350" loading="lazy"></div>
+                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-5"><p><a href="projekty/edu-lk/index.html">EDU LK: portál pro školy a rodiče</a></p><p>Informační architektura · UX/UI · Design systém</p></div></div>
                 </li>
                 <li class="project" data-cms-photo>
                     <div class="project__photo"><img src="media/static/votockova/project-liberecky-kraj.webp" alt="Mobilní web Libereckého kraje na třech telefonech: úvodní stránka s aktualitou, rozcestník oblastí a výpis aktualit, vedle karta Důležité informace" width="2400" height="1350" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-3"><p><a href="projekty/liberecky-kraj/index.html">Portál Libereckého kraje</a></p><p>Redesign · WCAG · Design systém</p></div></div>
-                </li>
-                <li class="project" data-cms-photo>
-                    <div class="project__photo"><img src="media/static/votockova/gallery-projekty-04.webp" alt="Web Reservanto na počítači a telefonu" width="1600" height="900" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-4"><p><a href="projekty/reservanto/index.html">Reservanto: web z rozhovorů</a></p><p>Project lead · Landing pages · UX audit</p></div></div>
-                </li>
-                <li class="project" data-cms-photo>
-                    <div class="project__photo"><img src="media/static/votockova/project-praha3.webp" alt="Žižkovský vysílač zespodu s plastikami lezoucích miminek Davida Černého" width="600" height="400" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-5"><p><a href="projekty/praha-3-edu-lk/index.html">Praha 3 a EDU LK: přístupné portály</a></p><p>Veřejná správa · Přístupnost</p></div></div>
+                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-3"><p><a href="projekty/liberecky-kraj/index.html">Portál Libereckého kraje</a></p><p>UX výzkum · Redesign · Design systém</p></div></div>
                 </li>
                 <li class="project" data-cms-photo>
                     <div class="project__photo"><img src="media/static/votockova/gallery-projekty-06.webp" alt="Web TGS na počítači a telefonu" width="1600" height="900" loading="lazy"></div>
                     <div class="project__text"><div class="sm_intext" data-cms-text="home:project-6"><p><a href="projekty/tgs/index.html">TGS: web a aplikace pro strojaře</a></p><p>Project lead · Web · Aplikace</p></div></div>
                 </li>
                 <li class="project" data-cms-photo>
-                    <div class="project__photo"><img src="media/static/votockova/gallery-projekty-07.webp" alt="Ukázka projektu FutureCareer" width="1600" height="900" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-7"><h3>iQLANDIA</h3><p>Aplikace a web projektu FutureCareer</p></div></div>
+                    <div class="project__photo"><img src="media/static/votockova/gallery-projekty-08.webp" alt="Portál Komory veterinárních lékařů na počítači a telefonu" width="1600" height="900" loading="lazy"></div>
+                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-8"><p><a href="projekty/kvl-cr/index.html">Komora veterinárních lékařů ČR</a></p><p>UX/UI · Formuláře · Členský portál</p></div></div>
                 </li>
                 <li class="project" data-cms-photo>
-                    <div class="project__photo"><img src="media/static/votockova/gallery-projekty-08.webp" alt="Portál Komory veterinárních lékařů na počítači a telefonu" width="1600" height="900" loading="lazy"></div>
-                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-8"><p><a href="projekty/vetkom/index.html">Vetkom: portál pro veterináře</a></p><p>Portál · Sekce pro členy</p></div></div>
+                    <div class="project__photo"><img src="media/static/votockova/gallery-projekty-04.webp" alt="Web Reservanto na počítači a telefonu" width="1600" height="900" loading="lazy"></div>
+                    <div class="project__text"><div class="sm_intext" data-cms-text="home:project-4"><p><a href="projekty/reservanto/index.html">Reservanto: web pro rezervační systém</a></p><p>UX výzkum · Informační architektura · Web</p></div></div>
                 </li>
             </ul>
         </div>
@@ -307,11 +299,11 @@
                         </div></div>
                         <div class="service__pains"><div class="sm_intext" data-cms-text="home:service-3-pains">
                             <h4>Napadá vás například</h4>
-                            <ul><li>Projekt nemá jasného vlastníka</li><li>Dodavatelé se míjejí a termíny ujíždějí</li><li>Nevíme, jestli změny něco přinesly</li><li>Nápadů je hodně, kapacity málo</li><li>Chybí nám v týmu designér</li></ul>
+                            <ul><li>O projekt se ve firmě nemá kdo starat</li><li>Dodavatelé se míjejí a termíny ujíždějí</li><li>Nevíme, jestli změny něco přinesly</li><li>Nápadů je hodně, kapacity málo</li><li>Chybí nám v týmu designér</li></ul>
                         </div></div>
                         <div class="service__work"><div class="sm_intext" data-cms-text="home:service-3-work">
                             <h4>Co pro vás udělám</h4>
-                            <ul><li><strong>Role ownera nebo PM</strong>, ať má produkt jednoho člověka, který ho drží.</li><li><strong>Backlog a priority</strong>: rychlé výhry hned, velké změny s plánem.</li><li><strong>Cíle a vyhodnocení dopadu</strong>, ať víte, co vám spolupráce přináší.</li><li><strong>Workshopy s týmem</strong>, ať se rozhodujete společně a rychle.</li><li><strong>Návrhy zlepšení z vlastní iniciativy</strong>, ne až když se něco pokazí.</li></ul>
+                            <ul><li><strong>Jeden jasný směr</strong>: hlídám priority, dodavatele i zákazníky.</li><li><strong>Priority a plán</strong>: rychlé výhry hned, velké změny s rozmyslem.</li><li><strong>Cíle a vyhodnocení dopadu</strong>, ať víte, co vám spolupráce přináší.</li><li><strong>Workshopy s týmem</strong>, ať se rozhodujete společně a rychle.</li><li><strong>Návrhy zlepšení z vlastní iniciativy</strong>, ne až když se něco pokazí.</li></ul>
                         </div></div>
                         <div class="service__cta"><div class="sm_intext" data-cms-text="home:service-3-cta"><p><a href="#kontakt">Domluvit konzultaci</a></p></div></div>
                     </div>

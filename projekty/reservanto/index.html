@@ -19,20 +19,20 @@
 
 
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
      
     <title>Reservanto: web z rozhovorů | BARBORA VOTOČKOVÁ</title>
-    <meta name="description" content="Případová studie: struktura webu Reservanto postavená na rozhovorech, šest landing pages a později externí konzultace redesignu a UX auditu.">
+    <meta name="description" content="Případová studie: struktura webu Reservanto postavená na rozhovorech, šest landing pages, ceník a nápověda.">
 
     
     <link rel="icon" href="../../favicon.ico" sizes="32x32">
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-    <meta name="theme-color" content="#f6f6f6">
+    <meta name="theme-color" content="#0b0b0b">
 
     
 
@@ -51,7 +51,7 @@
 
 
     <script>(function (h) {
-        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') { h.setAttribute('data-theme', t); } } catch (e) {}
+        try { var t = localStorage.getItem('theme'); h.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); } catch (e) { h.setAttribute('data-theme', 'dark'); }
     }(document.documentElement));
     (function (d) {
         try {
@@ -117,13 +117,11 @@
                         <div class="nav-flyout__card">
                         <ul class="nav-flyout__list">
                             <li><a class="nav-flyout__link" href="../amix/index.html"><span class="nav-flyout__name">AMIX</span><span class="nav-flyout__meta">E‑shop · Workshop</span></a></li>
-                            <li><a class="nav-flyout__link" href="../palac-liebieg/index.html"><span class="nav-flyout__name">Palác Liebieg</span><span class="nav-flyout__meta">Uživatelský průzkum · Workshop</span></a></li>
                             <li><a class="nav-flyout__link" href="../liberecky-kraj/index.html"><span class="nav-flyout__name">Liberecký kraj</span><span class="nav-flyout__meta">Redesign · WCAG · Design systém</span></a></li>
-                            <li><a class="nav-flyout__link" href="index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Project lead · Landing pages</span></a></li>
-                            <li><a class="nav-flyout__link" href="../praha-3-edu-lk/index.html"><span class="nav-flyout__name">Praha 3 a EDU LK</span><span class="nav-flyout__meta">Přístupné portály</span></a></li>
+                            <li><a class="nav-flyout__link" href="../edu-lk/index.html"><span class="nav-flyout__name">EDU LK</span><span class="nav-flyout__meta">Portál pro školy a rodiče</span></a></li>
                             <li><a class="nav-flyout__link" href="../tgs/index.html"><span class="nav-flyout__name">TGS</span><span class="nav-flyout__meta">Web a aplikace</span></a></li>
-                            <li><a class="nav-flyout__link" href="../../index.html#projekty"><span class="nav-flyout__name">iQLANDIA</span><span class="nav-flyout__meta">FutureCareer</span></a></li>
-                            <li><a class="nav-flyout__link" href="../vetkom/index.html"><span class="nav-flyout__name">Vetkom</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../kvl-cr/index.html"><span class="nav-flyout__name">KVL ČR</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Web · Landing pages</span></a></li>
                         </ul>
                         </div>
                         <a class="nav-flyout__all" href="../../index.html#projekty">Všechny projekty</a>
@@ -155,27 +153,20 @@
     
     <section class="case-head">
         <div class="container">
-            <nav class="breadcrumbs" aria-label="Drobečková navigace">
-                <ol class="breadcrumbs__list">
-                    <li><a href="../../index.html">Úvod</a></li>
-                    <li><a href="../../index.html#projekty">Projekty</a></li>
-                    <li aria-current="page">Reservanto</li>
-                </ol>
-            </nav>
-            <div class="case-head__text" data-enter>
+            <div class="case-head__text case-head__text--perex-3" data-enter>
                 <div class="sm_intext" data-cms-text="reservanto:head">
-                    <p>SaaS · Rozhovory · Landing pages</p>
-                    <h1>Reservanto: web postavený na rozhovorech se zákazníky</h1>
-                    <p>Reservanto je online rezervační systém pro poskytovatele služeb z nejrůznějších oborů. Jako Project Lead v UVM Interactive jsem vedla vznik nového webu: z rozhovorů a studie vznikla nová struktura a 6 landing pages pro jednotlivé obory. Později jsem se k projektu vrátila jako externí konzultantka redesignu a UX auditu.</p>
+                    <p>SaaS · Web · Landing pages</p>
+                    <h1>Reservanto</h1>
+                    <p>Reservanto je český online rezervační systém, který od roku 2013 používají tisíce provozoven napříč obory. V UVM Interactive jsem pro něj navrhla nový web: od struktury postavené na rozhovorech po landing pages pro jednotlivé obory.</p>
                 </div>
             </div>
             <div class="case-head__facts">
                 <div class="sm_intext" data-cms-text="reservanto:meta">
                     <ul>
-                        <li><strong>Klient</strong><br>Reservanto</li>
-                        <li><strong>Role</strong><br>Project Lead, později externí UX konzultantka</li>
-                        <li><strong>Agentura</strong><br>UVM Interactive</li>
-                        <li><strong>Rozsah</strong><br>Rozhovory, struktura webu, 6 landing pages, ceník, nápověda, UX audit</li>
+                        <li><strong>Klient</strong><br>Reservanto — ve spolupráci s UVM Interactive</li>
+                        <li><strong>Role</strong><br>UX výzkum, informační architektura, UX/UI, landing pages</li>
+                        <li><strong>Období</strong><br>2022–2024</li>
+                        <li><strong>Web</strong><br><a href="https://www.reservanto.cz" target="_blank" rel="noopener">reservanto.cz ↗</a></li>
                     </ul>
                 </div>
             </div>
@@ -185,48 +176,62 @@
     <section class="case">
         <div class="container">
             <div class="case__photo">
-                <div class="sm_intext" data-cms-text="reservanto:photo"><p><img src="../../media/static/votockova/hero-reservanto.webp" alt="Web Reservanto na počítači a telefonu" width="2400" height="1350" loading="eager"></p></div>
+                <div class="sm_intext" data-cms-text="reservanto:photo"><p><img src="../../media/static/votockova/hero-reservanto.webp" alt="Úvodní stránka Reservanto na notebooku a sekce Co zákazníci oceňují na telefonu" width="2400" height="1350" loading="eager"></p></div>
             </div>
         </div>
 
         <div class="container case__chapter" id="vyzva">
-            <div class="case__label"><h2>01 · Výzva</h2></div>
+            <div class="case__label"><h2>Výzva</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="reservanto:vyzva"><p>Reservanto nabízí jeden systém velmi různým podnikům. Web proto musel každé cílové skupině rychle ukázat, co pro ni systém udělá, přehledně představit nabídku a usnadnit pohyb mezi jednotlivými oblastmi.</p></div>
+                <div class="sm_intext" data-cms-text="reservanto:vyzva"><p>Rezervační systém používají provozovny z úplně různých oborů, od kadeřnictví po zdravotnická pracoviště. Web i systém musí být srozumitelné pro člověka, který si rezervaci zařizuje poprvé, a zároveň dát náročnějšímu provozovateli všechno, co potřebuje. Nejvíc práce dalo přehledně podat služby a ceník tak, aby si v nich každý obor našel to svoje.</p></div>
             </div>
         </div>
 
-        <div class="container case__chapter" id="co-jsem-delala">
-            <div class="case__label"><h2>02 · Co jsem dělala</h2></div>
+
+        <div class="container case__chapter" id="web-role">
+            <div class="case__label"><h2>Moje role</h2></div>
             <div class="case__body">
+                <div class="sm_intext case__intro" data-cms-text="reservanto:web-role"><p>V UVM jsem vedla návrh nového webu. Z rozhovorů a analýzy jsem postavila novou strukturu a obsahovou strategii, navrhla UX i UI a připravila šest landing pages pro jednotlivé obory podnikání. Po celou dobu jsem vedla schůzky s klientem a sbírala od něj obsahy.</p></div>
                 <ol class="case__steps">
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:krok-1"><h3>Rozhovory a studie</h3><p>Na začátku byly rozhovory a studie, ze kterých vyšla nová struktura webu.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:krok-2"><h3>Landing pages pro 6 oborů</h3><p>Pro každou ze šesti oblastí podnikání vznikla vlastní landing page s obsahem na míru a referencemi zákazníků.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:krok-3"><h3>Ceník, vlastnosti a nápověda</h3><p>Mezi čtyřmi tarify v ceníku se dá snadno přepínat, a to i na telefonu. Stránka Vlastnosti dostala přepínač čtyř hlavních sekcí a nově vznikla Nápověda s vyhledáváním a jasnými kategoriemi.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:krok-4"><h3>Redesign a UX audit</h3><p>Později jsem se k projektu vrátila jako externí konzultantka a pomáhala s redesignem a UX auditem.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:web-krok-1"><h3>Idea board a data od klienta</h3><p>Na začátku jsem připravila idea board s inspirací a dobrými příklady z oboru. Pracovala jsem s daty a zpětnou vazbou od klienta: Reservanto mělo vlastní data od svých zákazníků, která jsme si spolu prošli.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:web-krok-2"><h3>Struktura a wireframy</h3><p>Z rozhovorů a analýzy vznikla nová struktura webu a wireframy. Společně s klientem jsme rozdělili oblasti podnikání a ujasnili, jak se bude systém prezentovat hned na úvodní stránce.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:web-krok-3"><h3>UI a grafický lift značky</h3><p>Grafický návrh webu vznikal v několika kolech nad zpětnou vazbou klienta. Součástí byl i grafický lift značky, aby web působil svěže a moderně.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:web-krok-4"><h3>Landing pages pro obory</h3><p>Šest oblastí podnikání dostalo vlastní landing page s obsahem na míru a referencemi zákazníků.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:web-krok-5"><h3>Ceník, Vlastnosti a Nápověda</h3><p>Přehledný ceník se čtyřmi tarify, nová stránka Vlastnosti s přepínačem hlavních sekcí a sekce Nápověda s vyhledáváním a jasnými kategoriemi.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="reservanto:web-krok-6"><h3>Rozvoj po spuštění</h3><p>Po spuštění jsem web dál rozvíjela: jazykové mutace, e-mailové šablony a bannery pro kampaně.</p></div></div></li>
                 </ol>
             </div>
         </div>
 
-        <div class="container case__chapter" id="vystupy">
-            <div class="case__label"><h2>03 · Výstupy</h2></div>
+        <div class="container">
+            <ul class="case-strip" data-cms-gallery="reservanto-ukazky" aria-label="Ukázky webu Reservanto" tabindex="0">
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-cenik.webp" alt="Ceník se čtyřmi tarify a přepínačem roční a měsíční platby" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-m-krasa.webp" alt="Landing page oboru Krása a péče na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-oblasti.webp" alt="Rozcestník Oblasti podnikání s šesti obory" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-m-cenik.webp" alt="Ceník na telefonu s přepínačem roční a měsíční platby" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-krasa.webp" alt="Landing page oboru Krása a péče s fotkou, typy provozoven a logy zákazníků" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-m-zdravi.webp" alt="Landing page oboru Zdravotnictví na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-ocenuji.webp" alt="Sekce Co naši zákazníci na Reservantu nejvíce oceňují se záložkami" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-m-napoveda.webp" alt="Nápověda s vyhledáváním na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-funkce.webp" alt="Přehled okruhů funkcí v ceníku s porovnáním tarifů" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-m-vlastnosti.webp" alt="Stránka Vlastnosti s přepínačem čtyř hlavních sekcí na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-napoveda.webp" alt="Nápověda s vyhledáváním a kategoriemi článků" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-m-oblasti.webp" alt="Oblasti podnikání na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/reservanto-d-vlastnosti.webp" alt="Vlastnosti: rezervační formulář přímo na webu provozovny" width="1600" height="1200" loading="lazy"></li>
+            </ul>
+        </div>
+
+        <div class="container case__chapter" id="vysledky">
+            <div class="case__label"><h2>Výsledky</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="reservanto:vystupy">
-                    <ul>
-                        <li>Nová struktura webu</li>
-                        <li>6 landing pages pro jednotlivé obory</li>
-                        <li>Ceník se 4 tarify</li>
-                        <li>Stránky Vlastnosti a Nápověda</li>
-                        <li>UX audit</li>
-                    </ul>
-                </div>
+                <div class="sm_intext" data-cms-text="reservanto:vysledky"><ul class="case__rows"><li>Web srozumitelný pro každý obor</li><li>Jasný ceník a nápověda s vyhledáváním</li><li>Ceník a obsah, které si klient spravuje sám</li><li>Nová struktura služeb a přehlednější cílení na zákazníky</li></ul></div>
             </div>
         </div>
 
         <div class="container">
-            <a class="case-next" href="../praha-3-edu-lk/index.html">
+            <a class="case-next" href="../amix/index.html">
                 <span class="case-next__label">Další projekt</span>
-                <span class="case-next__title">Praha 3 a EDU LK</span>
+                <span class="case-next__title">AMIX</span>
             </a>
         </div>
     </section>

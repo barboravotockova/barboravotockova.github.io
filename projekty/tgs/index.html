@@ -19,7 +19,7 @@
 
 
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +32,7 @@
     <link rel="icon" href="../../favicon.ico" sizes="32x32">
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-    <meta name="theme-color" content="#f6f6f6">
+    <meta name="theme-color" content="#0b0b0b">
 
     
 
@@ -51,7 +51,7 @@
 
 
     <script>(function (h) {
-        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') { h.setAttribute('data-theme', t); } } catch (e) {}
+        try { var t = localStorage.getItem('theme'); h.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); } catch (e) { h.setAttribute('data-theme', 'dark'); }
     }(document.documentElement));
     (function (d) {
         try {
@@ -117,13 +117,11 @@
                         <div class="nav-flyout__card">
                         <ul class="nav-flyout__list">
                             <li><a class="nav-flyout__link" href="../amix/index.html"><span class="nav-flyout__name">AMIX</span><span class="nav-flyout__meta">E‑shop · Workshop</span></a></li>
-                            <li><a class="nav-flyout__link" href="../palac-liebieg/index.html"><span class="nav-flyout__name">Palác Liebieg</span><span class="nav-flyout__meta">Uživatelský průzkum · Workshop</span></a></li>
                             <li><a class="nav-flyout__link" href="../liberecky-kraj/index.html"><span class="nav-flyout__name">Liberecký kraj</span><span class="nav-flyout__meta">Redesign · WCAG · Design systém</span></a></li>
-                            <li><a class="nav-flyout__link" href="../reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Project lead · Landing pages</span></a></li>
-                            <li><a class="nav-flyout__link" href="../praha-3-edu-lk/index.html"><span class="nav-flyout__name">Praha 3 a EDU LK</span><span class="nav-flyout__meta">Přístupné portály</span></a></li>
+                            <li><a class="nav-flyout__link" href="../edu-lk/index.html"><span class="nav-flyout__name">EDU LK</span><span class="nav-flyout__meta">Portál pro školy a rodiče</span></a></li>
                             <li><a class="nav-flyout__link" href="index.html"><span class="nav-flyout__name">TGS</span><span class="nav-flyout__meta">Web a aplikace</span></a></li>
-                            <li><a class="nav-flyout__link" href="../../index.html#projekty"><span class="nav-flyout__name">iQLANDIA</span><span class="nav-flyout__meta">FutureCareer</span></a></li>
-                            <li><a class="nav-flyout__link" href="../vetkom/index.html"><span class="nav-flyout__name">Vetkom</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../kvl-cr/index.html"><span class="nav-flyout__name">KVL ČR</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Web · Landing pages</span></a></li>
                         </ul>
                         </div>
                         <a class="nav-flyout__all" href="../../index.html#projekty">Všechny projekty</a>
@@ -155,28 +153,20 @@
     
     <section class="case-head">
         <div class="container">
-            <nav class="breadcrumbs" aria-label="Drobečková navigace">
-                <ol class="breadcrumbs__list">
-                    <li><a href="../../index.html">Úvod</a></li>
-                    <li><a href="../../index.html#projekty">Projekty</a></li>
-                    <li aria-current="page">TGS</li>
-                </ol>
-            </nav>
-            <div class="case-head__text" data-enter>
+            <div class="case-head__text case-head__text--perex-3" data-enter>
                 <div class="sm_intext" data-cms-text="tgs:head">
                     <p>Strojírenství · Web · Mobilní aplikace</p>
-                    <h1>TGS: web s katalogem strojů a aplikace pro strojaře</h1>
-                    <p>Pro strojírenskou firmu TGS jsem jako Project Lead v UVM Interactive vedla vznik nového webu s katalogem strojů a nástrojů a nativní mobilní aplikace, strojírenské kalkulačky pro CNC operátory.</p>
+                    <h1>TGS</h1>
+                    <p>TGS je česká technologická a obchodní firma pro strojírenství. Začínala prodejem nástrojů, dnes zákazníkům dodává stroje, nástroje včetně vlastní výroby i technologické služby a umí připravit celé řešení od návrhu přes výrobu až po servis. Za UVM Interactive jsem pro TGS jako projektový lead navrhla a vedla nový web a navrhla mobilní aplikaci, praktického pomocníka pro techniky a obchodníky.</p>
                 </div>
             </div>
             <div class="case-head__facts">
                 <div class="sm_intext" data-cms-text="tgs:meta">
                     <ul>
                         <li><strong>Klient</strong><br>TGS</li>
-                        <li><strong>Role</strong><br>Project Lead</li>
-                        <li><strong>Agentura</strong><br>UVM Interactive</li>
-                        <li><strong>Období</strong><br>Web spuštěn na konci roku 2022</li>
-                        <li><strong>Rozsah</strong><br>Workshop, struktura webu, katalogy, formuláře, aplikace pro iOS a Android</li>
+                        <li><strong>Role</strong><br>Projektové vedení, UX a UI design (sitemapy, wireframy, design kit), rozvoj webu a support, návrh a design systém mobilní aplikace</li>
+                        <li><strong>Období</strong><br>2022–2024</li>
+                        <li><strong>Web</strong><br><a href="https://www.tgs.cz" target="_blank" rel="noopener">tgs.cz ↗</a></li>
                     </ul>
                 </div>
             </div>
@@ -186,46 +176,99 @@
     <section class="case">
         <div class="container">
             <div class="case__photo">
-                <div class="sm_intext" data-cms-text="tgs:photo"><p><img src="../../media/static/votockova/gallery-projekty-06.webp" alt="Web TGS na počítači a telefonu" width="1600" height="900" loading="eager"></p></div>
+                <div class="sm_intext" data-cms-text="tgs:photo"><p><img src="../../media/static/votockova/hero-tgs-zarizeni.webp" alt="Katalog rohových fréz na webu TGS na notebooku a kalkulačka tolerancí z aplikace TGS na telefonu" width="2400" height="1350" loading="eager"></p></div>
             </div>
         </div>
 
-        <div class="container case__chapter" id="vyzva">
-            <div class="case__label"><h2>01 · Výzva</h2></div>
-            <div class="case__body">
-                <div class="sm_intext" data-cms-text="tgs:vyzva"><p>Původní web neukazoval, jak široké a kvalitní služby TGS nabízí, a neměl žádný katalog. Strojaři navíc hledali tabulky, materiálová data a výpočty v papírových dokumentech.</p></div>
-            </div>
+        
+        <div class="container case-part" id="web">
+            <div class="sm_intext" data-cms-text="tgs:cast-web"><p>Část 01</p><h2>Web</h2></div>
         </div>
 
-        <div class="container case__chapter" id="co-jsem-delala">
-            <div class="case__label"><h2>02 · Co jsem dělala</h2></div>
+        <div class="container case__chapter" id="web-role">
+            <div class="case__label"><h2>Moje role</h2></div>
             <div class="case__body">
+                <div class="sm_intext case__intro" data-cms-text="tgs:web-role"><p>Pro TGS jsem navrhla celý web a vedla ho jako projektový lead.</p><p>Nejtěžší výzvou byl katalog nástrojů. Každý nástroj má vlastní specifické parametry a třeba u fréz se liší i samotná skladba informací. Bylo potřeba je promítnout tak, aby se strojaři i zákazníci rychle zorientovali a odnesli si přesně to, co hledají.</p><p>Náročné bylo i přehledně odprezentovat stroje. U speciálních i standardních typů je potřeba sdělit hodně specifických informací a k tomu i to, že pocházejí od různých výrobců.</p></div>
                 <ol class="case__steps">
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:krok-1"><h3>Workshop a návštěvy ve firmě</h3><p>Spolupráce začala společným workshopem. Několikrát jsme do TGS jeli, abychom pochopili firemní kulturu, zákazníky, produkty i jejich výrobu.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:krok-2"><h3>Nová struktura a katalogy</h3><p>S klientem jsme postavili novou přehlednou strukturu webu, rozcestník nástrojů podle kategorií a katalog strojů rozdělený na standardní a speciální. Každý produkt jde rovnou poptat formulářem u konkrétního obchodníka.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:krok-3"><h3>Aplikace pro strojaře</h3><p>Se strojaři z TGS vznikla mobilní kalkulačka: tabulky, materiálová data, výpočty řezných podmínek a převody na jednom místě, pro iOS i Android. Graficky navazuje na nový web.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:web-krok-1"><h3>Informační architektura</h3><p>Sitemapy, obsahové mapy a struktura webu. Stroje jsme například nečlenili podle výrobců, ale podle typu konstrukce, a představili je jako součást celé technologie.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:web-krok-2"><h3>UX a UI design</h3><p>Wireframy, finální grafické návrhy a design kit. Pro nástroje jsem navrhla společnou šablonu karty, ve které parametry jako průměr, materiály a chlazení ukazují ikony s vysvětlivkou.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:web-krok-3"><h3>Obsah a schůzky s klientem</h3><p>S marketingovým týmem klienta jsem na pravidelných schůzkách řešila celý web: co bude na které stránce a jak to podat. Získávala jsem od klienta podklady, texty, fotky strojů i katalogy, a předávala je k plnění.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:web-krok-4"><h3>Vedení projektu</h3><p>Celý projekt jsem řídila komunikačně i projektově jako projektový lead. Vedla jsem tým vývojářů, administrátorů, testerů a lidí, kteří nasazovali obsah, a byla spojkou mezi vývojem a klientem.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:web-krok-5"><h3>Rozvoj a support</h3><p>Po spuštění jsem web dál rozvíjela: produktové landing pages, produktové speciály, anglická mutace a další.</p></div></div></li>
+                    <li class="case__step case__step--icon" aria-hidden="true"><span class="step__icon"><svg viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="24" y="34" width="112" height="92"/><path d="M24 50h112"/><circle cx="32" cy="42" r="2"/><circle cx="40" cy="42" r="2"/><rect x="34" y="60" width="44" height="56"/><rect class="step__icon-pulse" x="86" y="60" width="40" height="24"/><rect x="86" y="92" width="40" height="24"/></svg></span></li>
                 </ol>
             </div>
         </div>
 
-        <div class="container case__chapter" id="vystupy">
-            <div class="case__label"><h2>03 · Výstupy</h2></div>
+        
+        <div class="container">
+            <ul class="case-gallery case-gallery--pair" data-cms-gallery="tgs-podklady" aria-label="Wireframy a cílové skupiny webu TGS">
+                <li class="case-gallery__item" data-cms-photo><img src="../../media/static/votockova/tgs-wireframy-4x3.webp" alt="Moje wireframy webu TGS: úvodní stránka, spolupráce, rozcestník Nástroje, kategorie Frézování a výpis rohových fréz" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-gallery__item" data-cms-photo><img src="../../media/static/votockova/tgs-stdc-rozostrena-4x3.webp" alt="Tabulka cílových skupin podle modelu See, Think, Do, Care, obsah buněk rozostřený" width="1600" height="1200" loading="lazy"></li>
+            </ul>
+        </div>
+
+        
+        <div class="container">
+            <ul class="case-strip" data-cms-gallery="tgs-web-ukazky" aria-label="Ukázky webu TGS" tabindex="0">
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-home.webp" alt="Úvodní stránka webu TGS v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-3dtisk.webp" alt="Stránka Velkoformátový 3D tisk na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-sluzby.webp" alt="Přehled služeb v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-rohove.webp" alt="Katalog rohových fréz s parametry nástrojů v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-rohove.webp" alt="Rohové frézy s parametry na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-portalova.webp" alt="Portálová centra od různých výrobců v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-home.webp" alt="Úvodní stránka na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-frezovani.webp" alt="Katalog nástrojů pro frézování v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-specialy.webp" alt="Speciální nástroje na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-3dtisk.webp" alt="Velkoformátový 3D tisk s galerií výrobků v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-servis.webp" alt="Formulář objednávky servisu na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-specialy.webp" alt="Speciální nástroje s poptávkovými formuláři v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-frezovani.webp" alt="Frézování na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-m-portalova.webp" alt="Portálová centra na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-servisinfo.webp" alt="Stránka TGS servis v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-d-servis.webp" alt="Objednávka servisu a náhradních dílů v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+            </ul>
+        </div>
+
+        
+        <div class="container case-part" id="aplikace">
+            <div class="sm_intext" data-cms-text="tgs:cast-aplikace"><p>Část 02</p><h2>Mobilní aplikace</h2></div>
+        </div>
+
+        <div class="container case__chapter" id="aplikace-role">
+            <div class="case__label"><h2>Moje role</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="tgs:vystupy">
-                    <ul>
-                        <li>Nová struktura webu</li>
-                        <li>Katalog nástrojů a katalog strojů</li>
-                        <li>Poptávkové a servisní formuláře</li>
-                        <li>Mobilní aplikace pro iOS a Android</li>
-                    </ul>
-                </div>
+                <div class="sm_intext case__intro" data-cms-text="tgs:aplikace-role"><p>Součástí byla i mobilní aplikace TGS. Je to strojírenská kalkulačka, „pomocník v kapse“ pro techniky a obchodníky: tolerance, závity a hodnoty pro frézování, soustružení a vrtání. Designově navazuje na nový web.</p></div>
+                <ol class="case__steps">
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:aplikace-krok-1"><h3>Návrh pro iOS i Android</h3><p>Celou aplikaci jsem navrhla s ohledem na zvyklosti iOS i Androidu a postavila pro ni ucelený design systém, aby fungovala správně na obou platformách.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:aplikace-krok-2"><h3>Kalkulačky a ikony</h3><p>Navrhla jsem obrazovky jednotlivých kalkulaček, jejich ovládání i ikony pro frézování, vrtání, soustružení, tolerance a závity.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="tgs:aplikace-krok-3"><h3>Zpětná vazba od uživatelů</h3><p>Sbírala jsem zpětnou vazbu od obchodníků, techniků i zákazníků a převáděla ji do vylepšení a oprav: rychlejší vyhledávání tolerancí, přenos hodnot mezi poli, srozumitelnější zadávání a doplnění chybějících hodnot.</p></div></div></li>
+                </ol>
             </div>
         </div>
 
         <div class="container">
-            <a class="case-next" href="../vetkom/index.html">
+            <ul class="case-strip" data-cms-gallery="tgs-aplikace-ukazky" aria-label="Ukázky mobilní aplikace TGS kalkulačka" tabindex="0">
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-app-vypocty.webp" alt="Aplikace TGS kalkulačka: přehled výpočtů a tabulek" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-app-frezovani.webp" alt="Aplikace TGS kalkulačka: výpočet řezných podmínek pro frézování" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-app-tolerance.webp" alt="Aplikace TGS kalkulačka: tolerance otvorů a hřídelí" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-app-normy.webp" alt="Aplikace TGS kalkulačka: převody norem materiálů" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-app-drsnosti.webp" alt="Aplikace TGS kalkulačka: převodník drsností" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/tgs-app-zavity.webp" alt="Aplikace TGS kalkulačka: otvory pod závitníky" width="900" height="1200" loading="lazy"></li>
+            </ul>
+        </div>
+
+        <div class="container case__chapter" id="vysledky">
+            <div class="case__label"><h2>Výsledky</h2></div>
+            <div class="case__body">
+                <div class="sm_intext" data-cms-text="tgs:vysledky"><ul class="case__rows"><li>Katalog, ve kterém se zorientuje strojař i zákazník</li><li>Web, který firma uřídí sama</li><li>Aplikace s výpočty na jednom místě, i offline</li><li>Dlouhodobý rozvoj po spuštění</li></ul></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <a class="case-next" href="../kvl-cr/index.html">
                 <span class="case-next__label">Další projekt</span>
-                <span class="case-next__title">Vetkom</span>
+                <span class="case-next__title">Komora veterinárních lékařů ČR</span>
             </a>
         </div>
     </section>
@@ -233,7 +276,7 @@
     <section class="section section--alt study-cta">
         <div class="container study-cta__inner">
             <div class="study-cta__text">
-                <div class="sm_intext" data-cms-text="tgs:cta-text"><h2>Řešíte něco podobného?</h2><p>Napište mi pár vět a domluvíme si úvodní hovor.</p></div>
+                <div class="sm_intext" data-cms-text="tgs:cta-text"><h2>Řešíte něco podobného?</h2><p>Napište mi pár vět a domluvíme si úvodní hovor.</p></div>
             </div>
             <div class="study-cta__action">
                 <div class="sm_intext" data-cms-text="tgs:cta"><p><a href="../../index.html#kontakt">Domluvit úvodní hovor</a></p></div>

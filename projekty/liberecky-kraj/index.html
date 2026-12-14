@@ -19,7 +19,7 @@
 
 
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +32,7 @@
     <link rel="icon" href="../../favicon.ico" sizes="32x32">
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-    <meta name="theme-color" content="#f6f6f6">
+    <meta name="theme-color" content="#0b0b0b">
 
     
 
@@ -51,7 +51,7 @@
 
 
     <script>(function (h) {
-        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') { h.setAttribute('data-theme', t); } } catch (e) {}
+        try { var t = localStorage.getItem('theme'); h.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); } catch (e) { h.setAttribute('data-theme', 'dark'); }
     }(document.documentElement));
     (function (d) {
         try {
@@ -117,13 +117,11 @@
                         <div class="nav-flyout__card">
                         <ul class="nav-flyout__list">
                             <li><a class="nav-flyout__link" href="../amix/index.html"><span class="nav-flyout__name">AMIX</span><span class="nav-flyout__meta">E‑shop · Workshop</span></a></li>
-                            <li><a class="nav-flyout__link" href="../palac-liebieg/index.html"><span class="nav-flyout__name">Palác Liebieg</span><span class="nav-flyout__meta">Uživatelský průzkum · Workshop</span></a></li>
                             <li><a class="nav-flyout__link" href="index.html"><span class="nav-flyout__name">Liberecký kraj</span><span class="nav-flyout__meta">Redesign · WCAG · Design systém</span></a></li>
-                            <li><a class="nav-flyout__link" href="../reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Project lead · Landing pages</span></a></li>
-                            <li><a class="nav-flyout__link" href="../praha-3-edu-lk/index.html"><span class="nav-flyout__name">Praha 3 a EDU LK</span><span class="nav-flyout__meta">Přístupné portály</span></a></li>
+                            <li><a class="nav-flyout__link" href="../edu-lk/index.html"><span class="nav-flyout__name">EDU LK</span><span class="nav-flyout__meta">Portál pro školy a rodiče</span></a></li>
                             <li><a class="nav-flyout__link" href="../tgs/index.html"><span class="nav-flyout__name">TGS</span><span class="nav-flyout__meta">Web a aplikace</span></a></li>
-                            <li><a class="nav-flyout__link" href="../../index.html#projekty"><span class="nav-flyout__name">iQLANDIA</span><span class="nav-flyout__meta">FutureCareer</span></a></li>
-                            <li><a class="nav-flyout__link" href="../vetkom/index.html"><span class="nav-flyout__name">Vetkom</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../kvl-cr/index.html"><span class="nav-flyout__name">KVL ČR</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Web · Landing pages</span></a></li>
                         </ul>
                         </div>
                         <a class="nav-flyout__all" href="../../index.html#projekty">Všechny projekty</a>
@@ -155,27 +153,20 @@
     
     <section class="case-head">
         <div class="container">
-            <nav class="breadcrumbs" aria-label="Drobečková navigace">
-                <ol class="breadcrumbs__list">
-                    <li><a href="../../index.html">Úvod</a></li>
-                    <li><a href="../../index.html#projekty">Projekty</a></li>
-                    <li aria-current="page">Liberecký kraj</li>
-                </ol>
-            </nav>
-            <div class="case-head__text" data-enter>
+            <div class="case-head__text case-head__text--perex-3" data-enter>
                 <div class="sm_intext" data-cms-text="liberecky-kraj:head">
                     <p>Veřejná správa · WCAG · Design systém</p>
-                    <h1>Liberecký kraj: přístupný portál pro občany i úřad</h1>
-                    <p>Redesign informačního portálu Krajského úřadu Libereckého kraje, který ročně používá přes 130 tisíc lidí. V UVM Interactive jsem vedla rozhovory s odbory a tiskovým oddělením, návrh jsem testovala a postavila ho na komponentovém design systému v souladu s WCAG.</p>
+                    <h1>Liberecký kraj</h1>
+                    <p>Informační portál Krajského úřadu Libereckého kraje. Jeden z nejnavštěvovanějších webů regionu — desítky tisíc uživatelů a miliony návštěv ročně. Rozsáhlý portál pro širokou a různorodou veřejnost, s nároky státní správy: zákonná přístupnost a srozumitelnost pro každého.</p>
                 </div>
             </div>
             <div class="case-head__facts">
                 <div class="sm_intext" data-cms-text="liberecky-kraj:meta">
                     <ul>
-                        <li><strong>Klient</strong><br>Liberecký kraj</li>
-                        <li><strong>Role</strong><br>UX/UI Designer</li>
-                        <li><strong>Agentura</strong><br>UVM Interactive</li>
-                        <li><strong>Rozsah</strong><br>Rozhovory, testování, UX/UI návrh, WCAG, design systém</li>
+                        <li><strong>Klient</strong><br>Liberecký kraj — ve spolupráci s UVM Interactive</li>
+                        <li><strong>Role</strong><br>Informační architektura, sitemapa, wireframy, UX výzkum a testování, UI design, design systém</li>
+                        <li><strong>Období</strong><br>2024 · 9 měsíců</li>
+                        <li><strong>Web</strong><br><a href="https://www.kraj-lbc.cz" target="_blank" rel="noopener">kraj-lbc.cz ↗</a></li>
                     </ul>
                 </div>
             </div>
@@ -185,55 +176,71 @@
     <section class="case">
         <div class="container">
             <div class="case__photo">
-                <div class="sm_intext" data-cms-text="liberecky-kraj:photo"><p><img src="../../media/static/votockova/hero-liberecky-kraj.webp" alt="Portál Libereckého kraje na počítači a telefonu" width="2400" height="1350" loading="eager"></p></div>
+                <div class="sm_intext" data-cms-text="liberecky-kraj:photo"><p><img src="../../media/static/votockova/hero-lk-zarizeni.webp" alt="Úvodní stránka portálu Libereckého kraje na notebooku a Aktuality na telefonu" width="2400" height="1350" loading="eager"></p></div>
             </div>
         </div>
 
-        <div class="container case__chapter" id="vyzva">
-            <div class="case__label"><h2>01 · Výzva</h2></div>
+        <div class="container case__chapter" id="vychozi-stav">
+            <div class="case__label"><h2>01 · Výchozí stav</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="liberecky-kraj:vyzva"><p>Portál kraje slouží široké veřejnosti i zaměstnancům úřadu a spojuje obsah mnoha odborů. Jako web veřejné správy musí splňovat zákonem dané požadavky na přístupnost a fungovat na mobilu, tabletu i speciálních zařízeních.</p></div>
+                <div class="sm_intext" data-cms-text="liberecky-kraj:vychozi-stav"><p>Původní web nesl velký technický dluh. Za roky na něm přibylo obrovské množství informací a stával se nepřehledným. Zastaralý systém navíc úředníkům nedovoloval držet obsah konzistentní a plnit web logicky.</p><p>Nový portál musel počítat s tím, že jako web veřejných informací bude obsahově dál nevyhnutelně růst. Struktura proto musela vydržet roky přibývání obsahu.</p></div>
             </div>
         </div>
 
         <div class="container case__chapter" id="co-jsem-delala">
-            <div class="case__label"><h2>02 · Co jsem dělala</h2></div>
+            <div class="case__label"><h2>02 · Moje role</h2></div>
             <div class="case__body">
+                <div class="sm_intext case__intro" data-cms-text="liberecky-kraj:role"><p>Měla jsem na starosti celou informační architekturu, od sitemapy a wireframů po testování, i rozhovory s tiskovým oddělením a odbory. Navázala jsem kompletním UI designem a společně s vývojáři jsme dodefinovali robustní design systém.</p><p>Nejtěžší bylo získat pro spolupráci odbory. Mnohé si daly s naplněním původního webu hodně práce, a tak bylo potřeba je přesvědčit, že se jim přechod vyplatí: nový web pro ně bude jednodušší a líp se v něm vyznají.</p></div>
                 <ol class="case__steps">
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-1"><h3>Rozhovory s odbory a tiskovým oddělením</h3><p>Zjišťovala jsem, jak odbory a tiskové oddělení s portálem pracují a co potřebují lidé, kteří na něj chodí.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-2"><h3>Testování návrhu</h3><p>Návrh jsem testovala a zjištění promítla do dalších verzí.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-3"><h3>Přístupnost podle WCAG</h3><p>Rozhraní jsem navrhovala tak, aby splňovalo požadavky WCAG a dalo se pohodlně používat na mobilu, tabletu i s asistivními technologiemi.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-4"><h3>Komponentový design systém</h3><p>Návrh stojí na knihovně komponent, ze kterých se skládají stránky portálu.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-1"><h3>Audit obsahu a struktury</h3><p>Celý projekt začal auditem obsahu. Jeho součástí bylo projít web, zmapovat jeho strukturu a obsah a oddělit aktuální informace od neaktuálních. S odbory jsme pak společně vyjasňovali, co se smaže a co zůstane.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-2"><h3>Zadání s tiskovým oddělením</h3><p>Na schůzkách s tiskovým oddělením, které zastupovalo i tehdejšího hejtmana, jsme prošli, co na webu funguje, co ne a co potřebují.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-3"><h3>Workshopy s odbory</h3><p>Zhruba deset schůzek s odbory, mimo jiné regionálního rozvoje, sociálních věcí, školství, dopravy, životního prostředí a zdravotnictví. Společně jsme procházeli jejich stávající stránky, novou strukturu a modelový wireframe.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-4"><h3>Testování struktury</h3><p>Na prototypu z wireframů jsme s lidmi z kraje plnili testovací úkoly a ověřovali použitelnost nové informační architektury. Ukázalo se, že informace v detailech odborů a v kartách Potřebuji zařídit je potřeba přeskupit, a podle výsledků jsme upravili jejich prioritizaci.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-5"><h3>Design systém a redakční systém</h3><p>S vývojáři UVM Interactive jsme stavěli robustní design systém a komponenty, testovali je a modernizovali redakční systém, do kterého vstupuje velké množství lidí z kraje.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="liberecky-kraj:krok-6"><h3>Přístupnost a vizuální styl</h3><p>Web je plně navržený s ohledem na přístupnost (WCAG) a zákonné požadavky státní správy. Písmo a barvy vycházejí z grafického manuálu kraje, kterému původní web neodpovídal.</p></div></div></li>
                 </ol>
             </div>
         </div>
 
-        <div class="container case__chapter" id="vystupy">
-            <div class="case__label"><h2>03 · Výstupy</h2></div>
-            <div class="case__body">
-                <div class="sm_intext" data-cms-text="liberecky-kraj:vystupy">
-                    <ul>
-                        <li>Poznatky z rozhovorů s odbory</li>
-                        <li>Testování návrhu</li>
-                        <li>UX/UI návrh responzivního portálu</li>
-                        <li>Komponentový design systém</li>
-                        <li>Přístupnost podle WCAG</li>
-                    </ul>
-                </div>
+        <div class="container">
+            <div class="case__photo case__photo--inline">
+                <div class="sm_intext" data-cms-text="liberecky-kraj:ia"><p><img src="../../media/static/votockova/ia-liberecky-kraj.webp" alt="Ilustrační rekonstrukce informační architektury podle webu kraj-lbc.cz: výřez sitemapy, šablony Detail odboru a Téma Potřebuji zařídit a tři cesty k formulářům" width="2400" height="1350" loading="lazy"></p></div>
             </div>
         </div>
 
-        <div class="container case__chapter" id="prinos">
-            <div class="case__label"><h2>04 · Co si odnáším</h2></div>
+        <div class="container case__chapter" id="co-vzniklo">
+            <div class="case__label"><h2>03 · Co vzniklo</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="liberecky-kraj:prinos"><p>U webu veřejné správy není přístupnost doplněk, ale základ, se kterým se počítá od první skici.</p></div>
+                <div class="sm_intext" data-cms-text="liberecky-kraj:co-vzniklo"><p>Web slouží dvěma skupinám: úředníkům, kteří ho sami plní, a veřejnosti, která v něm hledá, co potřebuje vyřídit.</p><ul><li><strong>Šablona odboru</strong><br>Jednotná kostra s často hledanými věcmi, formuláři, přehledným adresářem i prostorem pro vlastní aktuality odboru.</li><li><strong>Víc cest k informacím</strong><br>Přes témata v sekci Potřebuji zařídit, nebo klasicky přes úřad a odbory.</li><li><strong>Vyhledávání s filtry</strong><br>Podle typu výsledku i data, aby se dalo hledat i v rostoucím obsahu.</li><li><strong>Samospráva</strong><br>Interaktivní přehled rady a medailonky radních i zastupitelů.</li><li><strong>Aktuality se štítky</strong><br>Čtivější články, které se dají třídit podle témat.</li><li><strong>Přepínač barevnosti</strong><br>Drobný easter egg: web v šedé, nebo v červeno-růžových barvách kraje.</li></ul></div>
             </div>
         </div>
 
         <div class="container">
-            <a class="case-next" href="../reservanto/index.html">
+            <ul class="case-strip" data-cms-gallery="liberecky-kraj-ukazky" aria-label="Ukázky portálu Libereckého kraje" tabindex="0">
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-d-aktuality.webp" alt="Aktuality s kategoriemi v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-m-samosprava.webp" alt="Samospráva na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-d-zp.webp" alt="Téma Životní prostředí a zemědělství v sekci Potřebuji zařídit v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-m-aktuality.webp" alt="Aktuality na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-d-odbor.webp" alt="Detail Odboru dopravní obslužnosti s boční navigací v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-m-zp.webp" alt="Životní prostředí a zemědělství na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-d-samosprava.webp" alt="Samospráva s přehledem hejtmana, rady a zastupitelstva v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-m-pz.webp" alt="Potřebuji zařídit na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-d-pz.webp" alt="Přehled Potřebuji zařídit v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/lk-m-odbor.webp" alt="Detail odboru na telefonu" width="900" height="1200" loading="lazy"></li>
+            </ul>
+        </div>
+
+        <div class="container case__chapter" id="vysledky">
+            <div class="case__label"><h2>04 · Výsledky</h2></div>
+            <div class="case__body">
+                <div class="sm_intext" data-cms-text="liberecky-kraj:vysledky"><ul class="case__rows"><li>Struktura postavená na výzkumu</li><li>Přístupnost navržená podle zákonných požadavků</li><li>Design systém, který udrží konzistenci napříč tisíci stránek a stovkami editorů</li><li>Obsah, který zvládne vložit i neškolený úředník během chvíle</li><li>Snížení zátěže dotazů na úředníky</li></ul><p>Portál musel být nadčasový a sloužit dlouhá léta. Je postavený tak, že ustojí i případný redesign vizuální identity kraje.</p></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <a class="case-next" href="../tgs/index.html">
                 <span class="case-next__label">Další projekt</span>
-                <span class="case-next__title">Reservanto</span>
+                <span class="case-next__title">TGS</span>
             </a>
         </div>
     </section>

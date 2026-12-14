@@ -19,7 +19,7 @@
 
 
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +32,7 @@
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta name="theme-color" content="#f6f6f6">
+    <meta name="theme-color" content="#0b0b0b">
 
     
 
@@ -51,7 +51,7 @@
 
 
     <script>(function (h) {
-        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') { h.setAttribute('data-theme', t); } } catch (e) {}
+        try { var t = localStorage.getItem('theme'); h.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); } catch (e) { h.setAttribute('data-theme', 'dark'); }
     }(document.documentElement));
     (function (d) {
         try {
@@ -117,13 +117,11 @@
                         <div class="nav-flyout__card">
                         <ul class="nav-flyout__list">
                             <li><a class="nav-flyout__link" href="projekty/amix/index.html"><span class="nav-flyout__name">AMIX</span><span class="nav-flyout__meta">E‑shop · Workshop</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/palac-liebieg/index.html"><span class="nav-flyout__name">Palác Liebieg</span><span class="nav-flyout__meta">Uživatelský průzkum · Workshop</span></a></li>
                             <li><a class="nav-flyout__link" href="projekty/liberecky-kraj/index.html"><span class="nav-flyout__name">Liberecký kraj</span><span class="nav-flyout__meta">Redesign · WCAG · Design systém</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Project lead · Landing pages</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/praha-3-edu-lk/index.html"><span class="nav-flyout__name">Praha 3 a EDU LK</span><span class="nav-flyout__meta">Přístupné portály</span></a></li>
+                            <li><a class="nav-flyout__link" href="projekty/edu-lk/index.html"><span class="nav-flyout__name">EDU LK</span><span class="nav-flyout__meta">Portál pro školy a rodiče</span></a></li>
                             <li><a class="nav-flyout__link" href="projekty/tgs/index.html"><span class="nav-flyout__name">TGS</span><span class="nav-flyout__meta">Web a aplikace</span></a></li>
-                            <li><a class="nav-flyout__link" href="index.html#projekty"><span class="nav-flyout__name">iQLANDIA</span><span class="nav-flyout__meta">FutureCareer</span></a></li>
-                            <li><a class="nav-flyout__link" href="projekty/vetkom/index.html"><span class="nav-flyout__name">Vetkom</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="projekty/kvl-cr/index.html"><span class="nav-flyout__name">KVL ČR</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="projekty/reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Web · Landing pages</span></a></li>
                         </ul>
                         </div>
                         <a class="nav-flyout__all" href="index.html#projekty">Všechny projekty</a>

@@ -19,7 +19,7 @@
 
 
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="dark">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +32,7 @@
     <link rel="icon" href="../../favicon.ico" sizes="32x32">
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-    <meta name="theme-color" content="#f6f6f6">
+    <meta name="theme-color" content="#0b0b0b">
 
     
 
@@ -51,7 +51,7 @@
 
 
     <script>(function (h) {
-        try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') { h.setAttribute('data-theme', t); } } catch (e) {}
+        try { var t = localStorage.getItem('theme'); h.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); } catch (e) { h.setAttribute('data-theme', 'dark'); }
     }(document.documentElement));
     (function (d) {
         try {
@@ -117,13 +117,11 @@
                         <div class="nav-flyout__card">
                         <ul class="nav-flyout__list">
                             <li><a class="nav-flyout__link" href="index.html"><span class="nav-flyout__name">AMIX</span><span class="nav-flyout__meta">E‑shop · Workshop</span></a></li>
-                            <li><a class="nav-flyout__link" href="../palac-liebieg/index.html"><span class="nav-flyout__name">Palác Liebieg</span><span class="nav-flyout__meta">Uživatelský průzkum · Workshop</span></a></li>
                             <li><a class="nav-flyout__link" href="../liberecky-kraj/index.html"><span class="nav-flyout__name">Liberecký kraj</span><span class="nav-flyout__meta">Redesign · WCAG · Design systém</span></a></li>
-                            <li><a class="nav-flyout__link" href="../reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Project lead · Landing pages</span></a></li>
-                            <li><a class="nav-flyout__link" href="../praha-3-edu-lk/index.html"><span class="nav-flyout__name">Praha 3 a EDU LK</span><span class="nav-flyout__meta">Přístupné portály</span></a></li>
+                            <li><a class="nav-flyout__link" href="../edu-lk/index.html"><span class="nav-flyout__name">EDU LK</span><span class="nav-flyout__meta">Portál pro školy a rodiče</span></a></li>
                             <li><a class="nav-flyout__link" href="../tgs/index.html"><span class="nav-flyout__name">TGS</span><span class="nav-flyout__meta">Web a aplikace</span></a></li>
-                            <li><a class="nav-flyout__link" href="../../index.html#projekty"><span class="nav-flyout__name">iQLANDIA</span><span class="nav-flyout__meta">FutureCareer</span></a></li>
-                            <li><a class="nav-flyout__link" href="../vetkom/index.html"><span class="nav-flyout__name">Vetkom</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../kvl-cr/index.html"><span class="nav-flyout__name">KVL ČR</span><span class="nav-flyout__meta">Portál komory</span></a></li>
+                            <li><a class="nav-flyout__link" href="../reservanto/index.html"><span class="nav-flyout__name">Reservanto</span><span class="nav-flyout__meta">Web · Landing pages</span></a></li>
                         </ul>
                         </div>
                         <a class="nav-flyout__all" href="../../index.html#projekty">Všechny projekty</a>
@@ -155,27 +153,20 @@
     
     <section class="case-head">
         <div class="container">
-            <nav class="breadcrumbs" aria-label="Drobečková navigace">
-                <ol class="breadcrumbs__list">
-                    <li><a href="../../index.html">Úvod</a></li>
-                    <li><a href="../../index.html#projekty">Projekty</a></li>
-                    <li aria-current="page">AMIX</li>
-                </ol>
-            </nav>
-            <div class="case-head__text" data-enter>
+            <div class="case-head__text case-head__text--perex-3" data-enter>
                 <div class="sm_intext" data-cms-text="amix:head">
-                    <p>E‑shop · CX · Workshop</p>
-                    <h1>AMIX: e‑shop a produktové řady, kterým zákazník rozumí</h1>
-                    <p>AMIX stavěl nový e‑shop na Shoptetu s externím dodavatelem. Stála jsem na straně klienta jako UX konzultantka: připravila jsem designovou část zadání, pomohla vybrat dodavatele a hlídala, aby výsledek odpovídal návrhu i potřebám zákazníků.</p>
+                    <p>E‑shop · Shoptet · Workshop</p>
+                    <h1>AMIX</h1>
+                    <p>AMIX Nutrition je český výrobce sportovní výživy s vlastní výrobou, který přes 20 let roste hlavně díky distributorům daleko za hranicemi Česka. Portfolio se mezitím rozrostlo na osm produktových řad a značka se s rebrandingem posouvá od hardcore fitness k výkonu a regeneraci pro mnohem širší okruh sportovců. Já jsem měla na starosti dva propojené úkoly: nový e‑shop na Shoptetu a strategii produktových řad pro nový brandový web.</p>
                 </div>
             </div>
             <div class="case-head__facts">
                 <div class="sm_intext" data-cms-text="amix:meta">
                     <ul>
-                        <li><strong>Klient</strong><br>AMIX</li>
-                        <li><strong>Role</strong><br>UX konzultantka na straně klienta, facilitátorka workshopu</li>
-                        <li><strong>Platforma</strong><br>Shoptet</li>
-                        <li><strong>Rozsah</strong><br>Zadání, výběr dodavatele, 2 kola review, workshop produktových řad</li>
+                        <li><strong>Klient</strong><br>AMIX Nutrition — ve spolupráci se SMWORKS</li>
+                        <li><strong>Role</strong><br>UX konzultace e‑shopu, příprava zadání a hodnocení nabídek, facilitace workshopu, strategie produktových řad</li>
+                        <li><strong>Období</strong><br>2025</li>
+                        <li><strong>Web</strong><br><a href="https://www.amix.cz" target="_blank" rel="noopener">amix.cz ↗</a></li>
                     </ul>
                 </div>
             </div>
@@ -189,56 +180,84 @@
             </div>
         </div>
 
-        <div class="container case__chapter" id="vyzva">
-            <div class="case__label"><h2>01 · Výzva</h2></div>
-            <div class="case__body">
-                <div class="sm_intext" data-cms-text="amix:vyzva">
-                    <p>E‑shop dělal externí vývojář na hotové platformě. Klient potřeboval někoho, kdo bude mluvit za zákazníky a zároveň umí číst návrhy i implementaci. Druhou výzvou bylo široké portfolio produktových řad, ve kterém se zákazník snadno ztratil.</p>
-                </div>
-            </div>
+        
+        <div class="container case-part" id="e-shop">
+            <div class="sm_intext" data-cms-text="amix:cast-eshop"><p>Část 01</p><h2>E‑shop</h2></div>
         </div>
 
-        <div class="container case__chapter" id="co-jsem-delala">
-            <div class="case__label"><h2>02 · Co jsem dělala</h2></div>
+        <div class="container case__chapter" id="eshop-role">
+            <div class="case__label"><h2>Moje role</h2></div>
             <div class="case__body">
+                <div class="sm_intext case__intro" data-cms-text="amix:eshop-role"><p>Rebranding má fungovat hlavně tam, kde se rozhoduje o nákupu. E‑shop AMIXu běží na Shoptetu a vývoj dělal externí dodavatel. Byla jsem UX konzultant na straně klienta, od zadání přes úzkou spolupráci s dodavatelem až po kontrolu výsledku: připomínkovala jsem, testovala, vracela a ladila. A hlídala, aby se nový AMIX neztratil mezi kategoriemi, bannery a stovkami produktů.</p></div>
                 <ol class="case__steps">
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:krok-1"><h3>Zadání a výběr dodavatele</h3><p>Připravila jsem designovou část zadání a pomohla klientovi vyhodnotit nabídky dodavatelů.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:krok-2"><h3>Dvě kola review</h3><p>První kolo bylo strategické, druhé byl audit implementace oproti návrhu ve Figmě, od drobností po zásadní věci v nákupním procesu.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:krok-3"><h3>Návrhy řešení</h3><p>Navrhla jsem úpravy výpisu produktů, detailu produktu a košíku, aby zákazník rychleji našel, co hledá, a bez zaváhání dokončil nákup.</p></div></div></li>
-                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:krok-4"><h3>Workshop produktových řad</h3><p>Připravila a vedla jsem workshop se čtyřmi cvičeními: mapování portfolia, priority řad a nastavení komunikace. Výstupem je strategie řad s prioritními Performance, Black Line, GreenDay a Amix Nutrition a s komunikačním jádrem pro každou z nich.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:eshop-krok-1"><h3>Výběr dodavatele</h3><p>V týmu jsem pomáhala s posouzením a vyhodnocením nabídek dodavatelů.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:eshop-krok-2"><h3>Výpis, detail a košík</h3><p>Pomáhala jsem klientovi vést komunikaci s dodavatelem a navrhovala řešení výpisu produktů, detailu produktu a košíku. Součástí byly i společné schůzky klienta s dodavatelem.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:eshop-krok-3"><h3>Napojení doplňků</h3><p>Konzultovala jsem napojení doplňků na e‑shop, hlavně Pobo Builderu pro správu detailů produktů: jeho provedení i způsob napojení.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:eshop-krok-4"><h3>Vzorové detaily produktů</h3><p>Připravila jsem vzorové struktury, wireframy ve Figmě a inspiraci. Klientovi jsem dělala komunikační support, aby dokázal navrhnout detail produktu přesně podle svých potřeb.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:eshop-krok-5"><h3>Dvě kola review</h3><p>První kolo bylo strategické, druhé byl audit implementace proti návrhu ve Figmě, od drobností po zásadní věci v nákupním procesu.</p></div></div></li>
+                    <li class="case__step case__step--icon" aria-hidden="true"><span class="step__icon"><svg viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="24" y="34" width="112" height="92"/><path d="M24 50h112"/><circle cx="32" cy="42" r="2"/><circle cx="40" cy="42" r="2"/><rect x="34" y="60" width="44" height="56"/><rect class="step__icon-pulse" x="86" y="60" width="40" height="24"/><rect x="86" y="92" width="40" height="24"/></svg></span></li>
                 </ol>
             </div>
         </div>
 
-        <div class="container case__chapter" id="vystupy">
-            <div class="case__label"><h2>03 · Výstupy</h2></div>
+        <div class="container">
+            <ul class="case-strip" data-cms-gallery="amix-eshop" aria-label="Ukázky e‑shopu AMIX" tabindex="0">
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-d-home.webp" alt="Úvodní stránka e‑shopu AMIX v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-m-home.webp" alt="Úvodní stránka e‑shopu na telefonu" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-d-detail.webp" alt="Detail produktu Ultra Pure Whey v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-m-detail.webp" alt="Detail produktu na telefonu s výběrem příchuti" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-d-kategorie.webp" alt="Kategorie Proteiny s podkategoriemi a filtry v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-m-kategorie.webp" alt="Výpis proteinů na telefonu s filtry a tlačítky Detail" width="900" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-d-rada.webp" alt="Výpis řady Black Line v okně prohlížeče" width="1600" height="1200" loading="lazy"></li>
+                <li class="case-strip__item" data-cms-photo><img src="../../media/static/votockova/amix-m-rada.webp" alt="Řada Black Line na telefonu" width="900" height="1200" loading="lazy"></li>
+            </ul>
+        </div>
+
+        
+        <div class="container case-part" id="workshop">
+            <div class="sm_intext" data-cms-text="amix:cast-workshop"><p>Část 02</p><h2>Workshop produktových řad</h2></div>
+        </div>
+
+        <div class="container case__chapter" id="proc-workshop">
+            <div class="case__label"><h2>Proč vznikl</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="amix:vystupy">
-                    <ul>
-                        <li>Designové zadání</li>
-                        <li>Hodnocení nabídek dodavatelů</li>
-                        <li>2 kola review</li>
-                        <li>Návrhy výpisu, detailu a košíku</li>
-                        <li>Strategie produktových řad</li>
-                    </ul>
-                </div>
+                <div class="sm_intext" data-cms-text="amix:workshop-proc"><p>Velkou část byznysu AMIXu tvoří distributoři a obchodní partneři po celém světě. Ukázat jim příchutě proteinu nestačí, každá firma nebo fitko má vědět, s kým má tu čest a co AMIX umí. Proto vzniká samostatný brandový web pro partnery, výkladní skříň produktových řad, ambasadorů i výroby.</p><p>Při jeho přípravě jsme narazili na to, že chybí obsah pro produktové řady a že řady nejsou správně zadefinované. Osm řad se navzájem prolíná a těžko se komunikují jako jeden celek. Proto vznikl workshop.</p></div>
             </div>
         </div>
 
-        <div class="container case__chapter" id="prinos">
-            <div class="case__label"><h2>04 · Co si odnáším</h2></div>
+        <div class="container case__chapter" id="jak-probihal">
+            <div class="case__label"><h2>Jak probíhal</h2></div>
             <div class="case__body">
-                <div class="sm_intext" data-cms-text="amix:prinos">
-                    <p>Klient měl celou dobu na své straně člověka, který hájil zákazníky a hlídal kvalitu dodávky. Produktové řady dostaly jasné priority a jednotný způsob komunikace.</p>
-                    
-                </div>
+                <div class="sm_intext case__intro" data-cms-text="amix:workshop-uvod"><p>Workshop jsem připravila a facilitovala. Měl tři cíle: nastavit logiku řad, najít argumenty pro partnery a sjednotit, jak o řadách mluvíme na webu, u obchodníka i interně. Prošli jsme ho ve čtyřech cvičeních.</p></div>
+                <ol class="case__steps">
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:workshop-krok-1"><h3>Mapa portfolia</h3><p>Každý sám prošel karty všech osmi řad a označil, co není přesné nebo co ho překvapilo.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:workshop-krok-2"><h3>Cílové skupiny</h3><p>Záměry zákazníků jsme přiřazovali k řadě, která je obsluhuje.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:workshop-krok-3"><h3>Třídění řad</h3><p>Řady jsme rozmístili podle toho, kdo je reálně kupuje, a označili nejvýš tři s největším potenciálem růstu podle předem daných kritérií, třeba prodejnosti, marže nebo argumentu pro partnera.</p></div></div></li>
+                    <li class="case__step"><div class="case__step-text"><div class="sm_intext" data-cms-text="amix:workshop-krok-4"><h3>Positioning</h3><p>Pro řady jsme napsali positioning: pro koho je, čím se liší a proč si ji partner zařadí do sortimentu.</p></div></div></li>
+                    <li class="case__step case__step--icon case__step--wide" aria-hidden="true"><span class="step__icon"><svg viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M80 20v120M20 80h120"/><rect x="40" y="40" width="22" height="22"/><rect x="98" y="96" width="22" height="22"/><rect x="36" y="100" width="18" height="18"/><rect class="step__icon-pulse" x="69" y="69" width="22" height="22"/></svg></span></li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="container case__chapter" id="vystup">
+            <div class="case__label"><h2>Výstup</h2></div>
+            <div class="case__body">
+                <div class="sm_intext" data-cms-text="amix:workshop-vystup"><p>Z workshopu jsem zpracovala strategii produktových řad. Žádnou řadu nerušíme, soustředíme se na to, čemu dáváme prostor a jak o tom mluvíme. Prioritu dostaly řady s nejjasnějším vymezením.</p><p>Strategie slouží B2B partnerům, obchodníkům i internímu týmu AMIXu a je podkladem pro obsah nového brandového webu.</p></div>
             </div>
         </div>
 
         <div class="container">
-            <a class="case-next" href="../palac-liebieg/index.html">
+            <ul class="case-gallery case-gallery--workshop" data-cms-gallery="amix-workshop" aria-label="Záběry z workshopu">
+                <li class="case-gallery__item" data-cms-photo><img src="../../media/static/votockova/amix-workshop-figjam.webp" alt="Příprava workshopu ve FigJamu: draft karet řad, třídění na osách, positioning canvas a myšlenky" width="2174" height="1142" loading="lazy"></li>
+                <li class="case-gallery__item" data-cms-photo><img src="../../media/static/votockova/amix-workshop-tym.webp" alt="Účastníci workshopu u stěny s vyplněnými canvasy řad, vedle nástěnka s osami" width="2400" height="1800" loading="lazy"></li>
+                <li class="case-gallery__item" data-cms-photo><img src="../../media/static/votockova/amix-workshop-canvas.webp" alt="Vyplněný positioning canvas řady Black Line" width="1380" height="1035" loading="lazy"></li>
+            </ul>
+        </div>
+
+        <div class="container">
+            <a class="case-next" href="../edu-lk/index.html">
                 <span class="case-next__label">Další projekt</span>
-                <span class="case-next__title">Palác Liebieg</span>
+                <span class="case-next__title">EDU LK</span>
             </a>
         </div>
     </section>
@@ -246,7 +265,7 @@
     <section class="section section--alt study-cta">
         <div class="container study-cta__inner">
             <div class="study-cta__text">
-                <div class="sm_intext" data-cms-text="amix:cta-text"><h2>Řešíte něco podobného?</h2><p>Napište mi pár vět a domluvíme si úvodní hovor.</p></div>
+                <div class="sm_intext" data-cms-text="amix:cta-text"><h2>Řešíte něco podobného?</h2><p>Napište mi pár vět a domluvíme si úvodní hovor.</p></div>
             </div>
             <div class="study-cta__action">
                 <div class="sm_intext" data-cms-text="amix:cta"><p><a href="../../index.html#kontakt">Domluvit úvodní hovor</a></p></div>
